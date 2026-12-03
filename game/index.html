@@ -80,9 +80,10 @@ button{font:inherit;color:inherit}
 .cover{position:fixed;inset:0;background:rgba(255,255,255,.88);display:none;place-items:center;z-index:50;padding:20px;overflow:auto}
 .cover.on{display:grid}
 .panel{max-width:620px;width:100%;border:3px solid var(--ink);background:var(--paper);padding:28px 30px}
-.panel h2{font-size:46px;font-weight:900;letter-spacing:-.06em;margin:0 0 8px;line-height:1}
-.panel p{font-size:15px;font-weight:600;line-height:1.65;margin:0 0 12px}
-.panel ul{margin:0 0 18px;padding-left:20px;font-size:15px;line-height:1.75;font-weight:600}
+.panel h2{font-size:46px;font-weight:900;letter-spacing:-.06em;margin:0 0 22px;line-height:1.1}
+.panel p{font-size:15px;font-weight:600;line-height:1.85;margin:0 0 20px}
+.panel ul{margin:0 0 28px;padding-left:20px;font-size:15px;line-height:1.85;font-weight:600}
+.panel li+li{margin-top:10px}
 .final{display:flex;align-items:center;gap:14px;margin:12px 0 20px;font-size:16px;font-weight:800}
 .final span{display:inline-flex;align-items:center;gap:7px;opacity:.45}
 .final span.win{opacity:1}
@@ -169,9 +170,8 @@ button{font:inherit;color:inherit}
   <ul>
     <li>문제는 두 가지가 섞여 나와요. 표준어를 보고 방언 고르기, 방언을 보고 뜻 고르기.</li>
     <li>이미 상대 땅인 지역이 나오면, 맞혀서 뺏을 수 있어요. 대신 더 헷갈리는 보기가 나와요.</li>
-    <li><b>찍기</b>가 나오면 지도가 위에서 보는 시점으로 바뀌어요. 방언 하나를 보고 그 말을 쓰는 곳을 지도에서 누르세요. 맞거나 가까우면 2점.</li>
+    <li><b>찍기</b>가 나오면 방언 하나를 보고 그 말을 쓰는 곳을 지도에서 누르세요. 맞거나 가까우면 2점.</li>
     <li>나와 컴퓨터가 10턴씩 두고, 점수가 높은 쪽이 이겨요. 땅 1곳에 1점, 남도와 북도를 둘 다 가지면 2점 더.</li>
-    <li>지도는 끌어서 돌리고, 휠로 확대할 수 있어요.</li>
   </ul>
   <button class="btn dark" id="start" style="width:100%;padding:16px;font-size:18px">시작하기</button>
 </div></div>
