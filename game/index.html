@@ -27,7 +27,8 @@ button{font:inherit;color:inherit}
 @keyframes pop{0%{transform:scale(.6)}100%{transform:scale(1)}}
 .turn .left{font-size:13px;font-weight:800;margin-top:6px}
 .menu{right:24px;top:22px;display:flex;gap:8px}
-.tomap{text-decoration:none;color:var(--ink);display:inline-flex;align-items:center}
+.tomap{text-decoration:none;display:inline-flex;align-items:center;background:var(--ink)!important;color:var(--paper)!important}
+.tomap:hover{opacity:.85}
 .mbtn{border:3px solid var(--ink);background:var(--paper);padding:8px 12px;font-weight:800;font-size:13px;cursor:pointer}
 .mbtn:hover{background:var(--hi)}
 .bottom{left:50%;bottom:24px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px}
@@ -193,7 +194,7 @@ button{font:inherit;color:inherit}
 <canvas id="map3d" aria-label="한반도 입체 지도"></canvas>
 <div class="hud scores" id="scores"></div>
 <div class="hud turn"><div class="tag" id="turnTag"></div><div class="left" id="turnLeft"></div></div>
-<div class="hud menu"><a class="mbtn tomap" href="https://susie2028.github.io/dialect-map/">방언 지도 보러 가기</a><button class="mbtn" onclick="document.getElementById('intro').classList.add('on')">규칙</button><button class="mbtn" id="setBtn">설정</button></div>
+<div class="hud menu"><button class="mbtn" onclick="document.getElementById('intro').classList.add('on')">규칙</button><button class="mbtn" id="setBtn">설정</button><a class="mbtn tomap" href="https://susie2028.github.io/dialect-map/">방언 지도</a></div>
 <aside id="log" aria-label="나온 방언 기록"><h3>나온 방언 <span id="logN">0</span></h3><ol id="logList"></ol></aside>
 <div class="hud bottom"><div class="toast" id="toast" aria-live="polite"></div><button class="roll" id="roll" hidden aria-label="주사위 굴리기" title="주사위 굴리기 (스페이스)"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="5" width="38" height="38" rx="7" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="15" cy="15" r="3.6" fill="currentColor"/><circle cx="33" cy="15" r="3.6" fill="currentColor"/><circle cx="24" cy="24" r="3.6" fill="currentColor"/><circle cx="15" cy="33" r="3.6" fill="currentColor"/><circle cx="33" cy="33" r="3.6" fill="currentColor"/></svg></button></div>
 <div id="diceBox"><canvas id="dice3d"></canvas></div>
